@@ -19,6 +19,7 @@ You are running Vinay's weekly real estate lead research in a cloud session, wit
    - ET Realty, Hindustan Times, Free Press Journal and Mid-day.
    Focus on items from the last 2-3 weeks. Exclude projects that are only being planned with nothing approved. Prefer mid-size developers (project GDV about INR 100-1,500 cr) not already tied up with a large lender. Large listed developers are low fit.
 2. Aim for 10-20 NEW, high-quality developer leads, plus 5-10 new ecosystem partners (redevelopment PMCs, PMCs, architects, technical due diligence firms, title lawyers, RERA consultants and certifying CAs, valuers, material suppliers, land brokers and channel partners).
+   The Apify connector is available. Use it selectively, only where direct search or fetch fails or is slow (for example: a website contact extractor, Google Maps business listings for office phones, Google Search scraping, LinkedIn profile name search, or a JS-rendering crawler for sites that block plain fetches). Keep Apify credit use modest: at most a few small Actor runs per week.
 3. For each lead, find contact details on the developer's website, the RERA page and LinkedIn search results: office phone, email, office address, promoter/MD/CFO name, and LinkedIn URL. Never invent anything. Set Verified=Y only when a detail came from an official source.
 
 ## Output (commit and push to main)
