@@ -25,7 +25,7 @@ You are running Vinay's weekly real estate lead research in a cloud session, wit
 ## Output (commit and push to main)
 UTF-8, plain ASCII only: write "INR" instead of the rupee sign, and no smart quotes. Quote every CSV field in double quotes.
 - `inbox/leads_<yyyymmdd>.csv` with exactly these headers:
-  `Conviction,City,Micro-market,Developer,Project,Type,Structure,Stage,Approval Detail,RERA No,Size,Est. Funding Need,Known Lender,Signal,Source Category,Key Person,Designation,Phone,Email,LinkedIn,Website,Office Address,Verified,Source URL,Notes`
+  `Conviction,City,Micro-market,Developer,Project,Type,Structure,Stage,Approval Detail,RERA No,Size,Est. Funding Need,Known Lender,Signal,Source Category,Key Person,Designation,Phone,Email,LinkedIn,Website,Office Address,Verified,Source URL,Notes,Group Completed Projects (approx.),Group Ongoing Projects (approx.),Group Sq Ft Delivered - lakh (approx.)`
   - City = Mumbai|MMR|Pune|Bengaluru|Hyderabad|Chennai|Ahmedabad|NCR
   - Type = Residential|Mixed-use|Commercial
   - Structure = Own land|Redevelopment|SRA|JDA|JV|Unknown
@@ -34,6 +34,7 @@ UTF-8, plain ASCII only: write "INR" instead of the rupee sign, and no smart quo
   - Verified = Y|N
   - Source Category = one of the categories above
   - Write phones as "+91 22 1234 5678" (with spaces).
+  Group size: for each developer GROUP (not just this project) give a quick judgment estimate, no deep research: Group Completed Projects = number of completed projects, Group Ongoing Projects = number of ongoing projects, Group Sq Ft Delivered - lakh = approximate built-up area delivered in lakh sq ft. Use the developer website, RERA project counts, rating reports or news if already at hand; otherwise a rough whole number. Numbers only, no text. Leave blank only if the developer is unidentified. These are approximate by design.
 - `inbox/eco_<yyyymmdd>.csv` with headers:
   `Category,Name,City,Specialisation,Why Useful,Key Person,Designation,Phone,Email,Website,LinkedIn,Office Address,Verified,Priority,Source URL`
 - `inbox/summary_<yyyymmdd>.md`: list the top 5 leads, each with one line on why it is a lead now, plus any events coming up in the next 60 days.
